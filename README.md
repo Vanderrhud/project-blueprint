@@ -1,27 +1,29 @@
-# project-blueprint
+# [Project Name]
 
-Kerangka dokumen untuk solo developer yang bekerja bersama AI. Tidak terikat stack, bahasa, atau proyek tertentu. Dipakai sebagai template untuk memulai atau merapikan proyek apa pun.
+[One sentence describing what the product is and who it is for.]
 
-## Prinsip
+## Stack
+- [Language/framework]: [name only, no version required]
+- [Database]
+- [Primary external services]
 
-- Tulis hanya yang tidak bisa dibaca dari kode. Sisanya biarkan di kode.
-- Satu dokumen menjawab satu pertanyaan. Kalau tidak bisa dirumuskan dalam satu kalimat, dokumen itu tidak perlu ada.
-- Jenis dokumen terlihat dari lokasinya, jadi tidak perlu diingat.
+> The complete list is available in the dependency files. Technology decisions are documented in `docs/static/DECISIONS.md`.
 
-## Tiga jenis dokumen
+## Getting Started
+1. [Prerequisites]
+2. [Installation]
+3. [Configuration: list required environment variable names without their values]
+4. [Run the project]
 
-Pertanyaan pembeda: *"Kalau kodenya berubah besok, apakah dokumen ini ikut jadi salah?"*
+## Testing
+[Single command]
 
-| Jenis | Jawaban | Aturan |
-| --- | --- | --- |
-| Hidup | Ya, jadi salah | Harus diperbarui bersama kode. Jumlahnya sedikit. |
-| Statis | Tidak, karena mencatat masa lalu | Hanya ditambah, tidak pernah diedit. |
-| Sementara | Hanya berguna sampai pekerjaan selesai | Punya tanggal habis, lalu dihapus atau dipindah. |
+## Project Structure
+- `[folder]/`: [one-sentence description of its purpose]
 
-## Cara memakai
-
-1. Klik **Use this template** untuk membuat repo proyek baru.
-2. Isi dokumen hidup dengan isi proyekmu.
-3. Setiap selesai satu tugas, cocokkan dengan tabel pemicu di `AGENTS.md`.
-
-> Status: draf. Bagian ini dilengkapi setelah semua dokumen blueprint selesai.
+## Documentation
+- [Documentation Guide](docs/living/GUIDE.md)
+- [Product](docs/living/PRODUCT.md)
+- [Architecture](docs/living/ARCHITECTURE.md)
+- [Decisions](docs/static/DECISIONS.md)
+- [Agent Instructions](AGENTS.md)
